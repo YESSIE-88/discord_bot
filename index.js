@@ -436,14 +436,16 @@ async function handleCommands(message) {
     if (content === 'help' || content === 'Help') {
         await message.reply(`
             The commands you can use are:
-            \nbot_make_embed (create an embed)
-            \nbot_cancel_make_embed (discard embed creation)
-            \nbot_edit_embed (edit an already existing embed)
-            \nbot_cancel_edit_embed (discard editing an embed)
-            \nbot_add_member_<username> (add a member with current date)
-            \nbot_add_member_<username>_mm_dd_yy (add a member with specific date)
-            \nbot_check_member_<username> (check member's join date)
-            \nbot_list_members (list all tracked members)`);
+            \`\`\`
+            bot_make_embed (create an embed)
+            bot_cancel_make_embed (discard embed creation)
+            bot_edit_embed (edit an already existing embed)
+            bot_cancel_edit_embed (discard editing an embed)
+            bot_add_member_<username> (add a member with current date)
+            bot_add_member_<username>_mm_dd_yy (add a member with specific date)
+            bot_check_member_<username> (check member's join date)
+            bot_list_members (list all tracked members)
+            \`\`\``);
         return;
     }
 
